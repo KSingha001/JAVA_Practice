@@ -1,0 +1,68 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*~
+
+# Build directories
+/bin/
+**/bin/
+build/
+out/
+target/
+dist/
+
+# IDEs and editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+.recommenders/
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# Maven
+/.mvn/
+target/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+
+# Eclipse metadata
+.metadata/
+
+# VS Code workspace storage
+.vscode/
+
+# OS generated files
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+desktop.ini
+
+# Temporary files created by various tools
+hs_err_pid*
+coverage/
+
+# End of file
